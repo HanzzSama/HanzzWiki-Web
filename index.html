@@ -1,0 +1,719 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HanzzWiki: pusat unduhan aplikasi Windows</title>
+  <meta name="description" content="HanzzWiki adalah tempat tenang dan terkurasi untuk mengunduh aplikasi Windows tanpa iklan, installer bersih, dan arsip versi lengkap.">
+  <link rel="icon" type="image/png" href="./assets/favicon.png">
+  <link rel="apple-touch-icon" href="./assets/apple-touch-icon.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.css">
+  <link rel="stylesheet" href="./css/tokens.css">
+  <link rel="stylesheet" href="./css/base.css">
+  <link rel="stylesheet" href="./css/speaker.css">
+  <link rel="stylesheet" href="./css/sections.css">
+  <link rel="stylesheet" href="./css/responsive.css">
+</head>
+<body>
+  <h1 class="sr-only">HanzzWiki: pusat unduhan aplikasi Windows</h1>
+
+  <!-- 1. Nav -->
+  <header class="nav" id="site-nav">
+    <a href="#top" class="wordmark nav__brand" data-scroll-to="#top" aria-label="HanzzWiki home">
+      <img src="./assets/hanzzwiki-logo.png" alt="" class="wordmark-logo" width="26" height="26" draggable="false">
+      <span>hanzzwiki</span>
+    </a>
+
+    <nav class="nav__links" aria-label="Primary">
+      <span class="nav__hover-pill" aria-hidden="true"></span>
+      <a href="#design" class="nav__link" data-scroll-to="#design">Anatomi</a>
+      <a href="#owners" class="nav__link" data-scroll-to="#owners">Pengguna</a>
+      <a href="#buy" class="nav__link" data-scroll-to="#buy">Download</a>
+    </nav>
+
+    <div class="nav__right">
+      <div class="nav__play-wrap" data-nav-play-wrap>
+        <button type="button" class="play-btn" data-play-btn aria-pressed="false" aria-label="Play the demo track">
+          <span class="play-btn__ring" aria-hidden="true"></span>
+          <span class="play-btn__icons" aria-hidden="true">
+            <svg class="play-btn__icon play-btn__icon--play" viewBox="0 0 16 16" fill="currentColor">
+              <path d="M4.5 2.75l8.5 5.25-8.5 5.25V2.75z"/>
+            </svg>
+            <svg class="play-btn__icon play-btn__icon--pause" viewBox="0 0 16 16" fill="currentColor">
+              <rect x="3.5" y="2.75" width="3" height="10.5" rx="0.75"/>
+              <rect x="9.5" y="2.75" width="3" height="10.5" rx="0.75"/>
+            </svg>
+          </span>
+        </button>
+        <span class="nav__play-meta" aria-hidden="true">
+          <span class="level-bars" data-level-bars>
+            <i></i><i></i><i></i><i></i>
+          </span>
+          <span>Core Live</span>
+        </span>
+      </div>
+
+      <a href="#buy" class="nav__price-link" data-scroll-to="#buy">v0.3.0</a>
+
+      <button type="button" class="nav__bag" data-bag-btn data-scroll-to="#buy" aria-label="Antrian unduhan">
+        <svg class="nav__bag-icon" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M8 2.5v7.5"/>
+          <path d="M4.75 7.25L8 10.5l3.25-3.25"/>
+          <path d="M3 13h10"/>
+        </svg>
+        <span class="roller" data-bag-count>0</span>
+      </button>
+    </div>
+
+    <div class="nav__progress" aria-hidden="true"></div>
+  </header>
+
+  <main id="top">
+    <!-- 2. Pinned Story (Hero included) -->
+    <section class="story" id="design" aria-label="Anatomi HanzzWiki">
+      <div class="story__stage">
+        <canvas class="story__canvas" aria-hidden="true"></canvas>
+        <div class="story__watermark" aria-hidden="true">WIN</div>
+
+        <div class="story__speaker-wrap" data-story-speaker-wrap>
+          <div data-story-speaker></div>
+        </div>
+
+        <!-- Hero UI -->
+        <div class="hero-ui" data-hero-ui>
+          <div class="hero-ui__drag" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M5.5 4.5L2 8l3.5 3.5"/>
+              <path d="M10.5 4.5L14 8l-3.5 3.5"/>
+              <path d="M2.5 8h11"/>
+            </svg>
+            <span>Geser untuk melihat orbit</span>
+          </div>
+
+          <div class="hero-ui__bottom">
+            <p class="hero-ui__headline" aria-hidden="true">
+              <span class="hero-ui__line"><span>App Windows,</span></span>
+              <span class="hero-ui__line"><span>lebih bersih.</span></span>
+            </p>
+
+            <div class="hero-ui__aside" data-hero-aside>
+              <div class="hero-player" data-hero-player>
+                <button type="button" class="play-btn" data-play-btn aria-pressed="false" aria-label="Play the demo track">
+                  <span class="play-btn__ring" aria-hidden="true"></span>
+                  <span class="play-btn__icons" aria-hidden="true">
+                    <svg class="play-btn__icon play-btn__icon--play" viewBox="0 0 16 16" fill="currentColor">
+                      <path d="M4.5 2.75l8.5 5.25-8.5 5.25V2.75z"/>
+                    </svg>
+                    <svg class="play-btn__icon play-btn__icon--pause" viewBox="0 0 16 16" fill="currentColor">
+                      <rect x="3.5" y="2.75" width="3" height="10.5" rx="0.75"/>
+                      <rect x="9.5" y="2.75" width="3" height="10.5" rx="0.75"/>
+                    </svg>
+                  </span>
+                </button>
+                <div class="hero-player__text">
+                  <span class="hero-player__title-row">
+                    <span class="level-bars hero-player__bars" data-level-bars aria-hidden="true">
+                      <i></i><i></i><i></i><i></i>
+                    </span>
+                    <span data-hero-player-title>Aktifkan inti resonansi</span>
+                  </span>
+                  <span class="hero-player__sub" data-hero-player-sub>Putar audio ambient dari browser</span>
+                </div>
+              </div>
+
+              <p class="hero-ui__desc">
+                HanzzWiki adalah rumah unduhan aplikasi Windows yang bersih, terverifikasi, dan cepat. Tanpa installer bundel, tanpa iklan pop-up.
+              </p>
+
+              <div class="hero-ui__actions">
+                <button type="button" class="add-key" data-add-btn>
+                  <span class="add-key__cap">
+                    <span class="add-key__sheen" aria-hidden="true"></span>
+                    <span class="add-key__label-wrap">
+                      <span class="add-key__label add-key__label--default">Download v0.3.0, Gratis</span>
+                      <span class="add-key__label add-key__label--added">
+                        <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                          <path d="M3 8.5l3.2 3.2L13 5"/>
+                        </svg>
+                        Ditambahkan ke antrian
+                      </span>
+                    </span>
+                    <span class="add-key__plus" aria-hidden="true"></span>
+                    <span class="add-key__progress" aria-hidden="true"></span>
+                  </span>
+                </button>
+
+                <a href="#chapter-oak" class="hero-ui__apart" data-scroll-story="0">Lihat anatomi</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapters -->
+        <div class="story__chapters">
+          <article class="chapter chapter--left" id="chapter-oak" data-chapter="0" tabindex="-1">
+            <h2 class="chapter__title">Installer bersih.</h2>
+            <p class="chapter__body">
+              Setiap paket Windows dikurasi langsung dari sumber resmi, diverifikasi checksum SHA-256, dan bebas dari bloatware maupun toolbar tambahan.
+            </p>
+          </article>
+
+          <article class="chapter chapter--right" id="chapter-ports" data-chapter="1" tabindex="-1">
+            <h2 class="chapter__title">Arsip versi lengkap.</h2>
+            <p class="chapter__body">
+              Butuh versi stabil lama untuk perangkat lawas atau kompatibilitas kerja? Semua rilis sebelumnya tersimpan rapi dan siap diunduh kapan saja.
+            </p>
+          </article>
+
+          <article class="chapter chapter--left" id="chapter-dial" data-chapter="2" tabindex="-1">
+            <h2 class="chapter__title">Satu katalog desktop.</h2>
+            <p class="chapter__body">
+              Putar dial di bawah untuk mengatur volume ambient, atau jelajahi kategori utilitas, catatan, kalender, dan produktivitas lokal di satu tempat.
+            </p>
+          </article>
+
+          <article class="chapter chapter--left" id="chapter-inside" data-chapter="3" tabindex="-1">
+            <h2 class="chapter__title">Enam modul HanzzWiki.</h2>
+            <p class="chapter__body">
+              Seluruh menu utama HanzzWiki berjalan lokal dalam satu workspace. Scroll bertahap untuk menyorot tiap modul dari 01 hingga 06.
+            </p>
+            <ol class="chapter__legend">
+              <li data-layer-item="0">
+                <span class="chapter__legend-num">01</span>
+                <span class="chapter__legend-text"><strong>AI Assistant</strong><span>Obrolan dengan AI lokal offline</span></span>
+              </li>
+              <li data-layer-item="1">
+                <span class="chapter__legend-num">02</span>
+                <span class="chapter__legend-text"><strong>Calendar</strong><span>Tugas aktif &amp; jadwal tenggat</span></span>
+              </li>
+              <li data-layer-item="2">
+                <span class="chapter__legend-num">03</span>
+                <span class="chapter__legend-text"><strong>Inbox</strong><span>Classroom &amp; Gmail terpadu</span></span>
+              </li>
+              <li data-layer-item="3">
+                <span class="chapter__legend-num">04</span>
+                <span class="chapter__legend-text"><strong>Chat</strong><span>Arsip WhatsApp lokal</span></span>
+              </li>
+              <li data-layer-item="4">
+                <span class="chapter__legend-num">05</span>
+                <span class="chapter__legend-text"><strong>Note</strong><span>Catatan &amp; folder terorganisir</span></span>
+              </li>
+              <li data-layer-item="5">
+                <span class="chapter__legend-num">06</span>
+                <span class="chapter__legend-text"><strong>Finance</strong><span>Saldo, anggaran &amp; transaksi</span></span>
+              </li>
+            </ol>
+          </article>
+        </div>
+
+        <!-- Right-edge rail (1024px+) -->
+        <nav class="story-rail" aria-label="Bagian anatomi">
+          <button type="button" class="story-rail__btn" data-rail-btn="0">
+            <span>Installer</span>
+            <span class="story-rail__bar" aria-hidden="true"><span class="story-rail__fill"></span></span>
+          </button>
+          <button type="button" class="story-rail__btn" data-rail-btn="1">
+            <span>Arsip</span>
+            <span class="story-rail__bar" aria-hidden="true"><span class="story-rail__fill"></span></span>
+          </button>
+          <button type="button" class="story-rail__btn" data-rail-btn="2">
+            <span>Katalog</span>
+            <span class="story-rail__bar" aria-hidden="true"><span class="story-rail__fill"></span></span>
+          </button>
+          <button type="button" class="story-rail__btn" data-rail-btn="3">
+            <span>Lapisan</span>
+            <span class="story-rail__bar" aria-hidden="true"><span class="story-rail__fill"></span></span>
+          </button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- 3. Download, with sticky details -->
+    <section class="buy" id="buy" tabindex="-1" aria-label="Download HanzzWiki">
+      <div class="buy__left version-stack">
+        <!-- Card 1: v0.3.0 -->
+        <article
+          class="buy-stage version-visual-card is-selected"
+          data-release-card="v0.3.0"
+          data-version="v0.3.0"
+          style="--v-accent: #E07A5F"
+          tabindex="0"
+          role="button"
+          aria-pressed="true"
+          aria-label="Pilih versi v0.3.0 Rilis Stabil"
+        >
+          <div class="buy-stage__tint" aria-hidden="true"></div>
+          <div class="buy-stage__spot" data-card-spot aria-hidden="true"></div>
+
+          <div class="version-stage__top">
+            <span class="version-badge">
+              <span class="version-badge__dot" aria-hidden="true"></span>
+              <span>Rilis Stabil</span>
+            </span>
+
+            <div class="buy-stage__top-right">
+              <span class="buy-stage__status" data-buy-status>Listen</span>
+              <button type="button" class="play-btn" data-play-btn aria-pressed="false" aria-label="Play the demo track">
+                <span class="play-btn__ring" aria-hidden="true"></span>
+                <span class="play-btn__icons" aria-hidden="true">
+                  <svg class="play-btn__icon play-btn__icon--play" viewBox="0 0 16 16" fill="currentColor">
+                    <path d="M4.5 2.75l8.5 5.25-8.5 5.25V2.75z"/>
+                  </svg>
+                  <svg class="play-btn__icon play-btn__icon--pause" viewBox="0 0 16 16" fill="currentColor">
+                    <rect x="3.5" y="2.75" width="3" height="10.5" rx="0.75"/>
+                    <rect x="9.5" y="2.75" width="3" height="10.5" rx="0.75"/>
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="version-art" aria-hidden="true">
+            <svg viewBox="0 0 520 400" class="version-art__svg">
+              <g opacity="0.16" stroke="#1B1A18" stroke-width="0.75">
+                <line x1="260" y1="20" x2="260" y2="380"/>
+                <line x1="40" y1="200" x2="480" y2="200"/>
+              </g>
+              <circle cx="260" cy="200" r="142" fill="none" stroke="rgba(27,26,24,0.16)" stroke-dasharray="2 6"/>
+              <circle cx="260" cy="200" r="108" fill="none" stroke="rgba(27,26,24,0.22)"/>
+              <ellipse cx="260" cy="200" rx="168" ry="42" fill="none" stroke="rgba(27,26,24,0.58)" stroke-width="1.3" transform="rotate(-14 260 200)"/>
+              <ellipse cx="260" cy="200" rx="134" ry="30" fill="none" stroke="#E07A5F" stroke-width="1.8" transform="rotate(64 260 200)"/>
+              <circle cx="260" cy="200" r="46" fill="rgba(224,122,95,0.22)"/>
+              <circle cx="260" cy="200" r="32" fill="#121110"/>
+              <circle cx="260" cy="200" r="33" fill="none" stroke="#FFBE9B" stroke-width="1.4"/>
+              <circle cx="388" cy="166" r="4.5" fill="#1B1A18"/>
+              <circle cx="204" cy="84" r="4.5" fill="#E07A5F"/>
+              <text x="260" y="366" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="rgba(27,26,24,0.48)">ARMILLARY CORE / BUILD 030</text>
+            </svg>
+          </div>
+
+          <div class="version-stage__watermark" aria-hidden="true">0.3</div>
+
+          <div class="buy-stage__caption">
+            <span class="mono" data-card-filename="v0.3.0">HanzzWiki-0.3.0-x64.exe</span>
+            <span class="mono">48 MB · Des 2026</span>
+          </div>
+        </article>
+
+        <!-- Card 2: v0.2.4 -->
+        <article
+          class="buy-stage version-visual-card"
+          data-release-card="v0.2.4"
+          data-version="v0.2.4"
+          style="--v-accent: #7A916D"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+          aria-label="Pilih versi v0.2.4 LTS Stabil"
+        >
+          <div class="buy-stage__tint" aria-hidden="true"></div>
+          <div class="buy-stage__spot" data-card-spot aria-hidden="true"></div>
+
+          <div class="version-stage__top">
+            <span class="version-badge">
+              <span class="version-badge__dot" aria-hidden="true"></span>
+              <span>LTS Stabil</span>
+            </span>
+          </div>
+
+          <div class="version-art" aria-hidden="true">
+            <svg viewBox="0 0 520 400" class="version-art__svg">
+              <g opacity="0.16" stroke="#1B1A18" stroke-width="0.75">
+                <line x1="160" y1="40" x2="160" y2="360"/>
+                <line x1="260" y1="40" x2="260" y2="360"/>
+                <line x1="360" y1="40" x2="360" y2="360"/>
+              </g>
+              <rect x="136" y="218" width="248" height="44" rx="22" fill="none" stroke="rgba(27,26,24,0.24)" stroke-width="1.2"/>
+              <rect x="156" y="182" width="208" height="44" rx="22" fill="rgba(122,145,109,0.14)" stroke="#7A916D" stroke-width="1.4"/>
+              <rect x="176" y="146" width="168" height="44" rx="22" fill="rgba(27,26,24,0.06)" stroke="rgba(27,26,24,0.48)" stroke-width="1.2"/>
+              <circle cx="260" cy="168" r="24" fill="#121110"/>
+              <circle cx="260" cy="168" r="26" fill="none" stroke="#B7CEAA" stroke-width="1.3"/>
+              <circle cx="344" cy="204" r="4" fill="#7A916D"/>
+              <circle cx="158" cy="240" r="4" fill="#1B1A18"/>
+              <text x="260" y="366" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="rgba(27,26,24,0.48)">STABLE LTS / BUILD 024</text>
+            </svg>
+          </div>
+
+          <div class="version-stage__watermark" aria-hidden="true">0.2</div>
+
+          <div class="buy-stage__caption">
+            <span class="mono" data-card-filename="v0.2.4">HanzzWiki-0.2.4-x64.exe</span>
+            <span class="mono">44 MB · Okt 2026</span>
+          </div>
+        </article>
+
+        <!-- Card 3: v0.1.9 -->
+        <article
+          class="buy-stage version-visual-card"
+          data-release-card="v0.1.9"
+          data-version="v0.1.9"
+          style="--v-accent: #CE8F40"
+          tabindex="0"
+          role="button"
+          aria-pressed="false"
+          aria-label="Pilih versi v0.1.9 Arsip Klasik"
+        >
+          <div class="buy-stage__tint" aria-hidden="true"></div>
+          <div class="buy-stage__spot" data-card-spot aria-hidden="true"></div>
+
+          <div class="version-stage__top">
+            <span class="version-badge">
+              <span class="version-badge__dot" aria-hidden="true"></span>
+              <span>Arsip Klasik</span>
+            </span>
+          </div>
+
+          <div class="version-art" aria-hidden="true">
+            <svg viewBox="0 0 520 400" class="version-art__svg">
+              <g opacity="0.16" stroke="#1B1A18" stroke-width="0.75" stroke-dasharray="3 5">
+                <circle cx="260" cy="200" r="140" fill="none"/>
+                <circle cx="260" cy="200" r="92" fill="none"/>
+                <line x1="120" y1="200" x2="400" y2="200"/>
+                <line x1="260" y1="60" x2="260" y2="340"/>
+              </g>
+              <path d="M 168 200 A 92 92 0 0 1 260 108" fill="none" stroke="#CE8F40" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M 352 200 A 92 92 0 0 1 260 292" fill="none" stroke="#1B1A18" stroke-width="2" stroke-linecap="round"/>
+              <path d="M 136 270 A 140 140 0 0 1 260 60" fill="none" stroke="rgba(206,143,64,0.45)" stroke-width="1.2"/>
+              <circle cx="260" cy="200" r="28" fill="#121110"/>
+              <circle cx="260" cy="108" r="4.5" fill="#CE8F40"/>
+              <circle cx="260" cy="292" r="4.5" fill="#1B1A18"/>
+              <text x="260" y="366" text-anchor="middle" font-family="IBM Plex Mono, monospace" font-size="11" fill="rgba(27,26,24,0.48)">ARCHIVE CLASSIC / BUILD 019</text>
+            </svg>
+          </div>
+
+          <div class="version-stage__watermark" aria-hidden="true">0.1</div>
+
+          <div class="buy-stage__caption">
+            <span class="mono" data-card-filename="v0.1.9">HanzzWiki-0.1.9-x64.exe</span>
+            <span class="mono">39 MB · Agu 2026</span>
+          </div>
+        </article>
+      </div>
+
+      <!-- Sticky release selector column -->
+      <div class="buy__right">
+        <div class="release-eyebrow">
+          <span class="mono">Windows 10/11 · x64</span>
+          <span class="release-eyebrow__sep" aria-hidden="true"></span>
+          <span>Gratis &amp; Open-Source</span>
+        </div>
+
+        <h2 class="buy-title">HanzzWiki Desktop</h2>
+        <p class="buy-sub">Pilih versi rilis, format installer, dan verifikasi checksum sebelum mengunduh.</p>
+
+        <!-- Interactive version selector -->
+        <div class="version-list" role="radiogroup" aria-label="Pilih versi HanzzWiki">
+          <button type="button" class="version-card" role="radio" aria-checked="true" data-version-btn="v0.3.0" tabindex="0">
+            <span class="version-card__dot" style="--v-dot: #E07A5F" aria-hidden="true"></span>
+            <span class="version-card__main">
+              <span class="version-card__title">
+                <strong class="mono">v0.3.0</strong>
+                <span class="version-card__tag">Terbaru</span>
+              </span>
+              <span class="version-card__desc">Armillary core, 6 modul lokal &amp; pencarian cepat</span>
+            </span>
+            <span class="version-card__meta mono">48 MB</span>
+          </button>
+
+          <button type="button" class="version-card" role="radio" aria-checked="false" data-version-btn="v0.2.4" tabindex="-1">
+            <span class="version-card__dot" style="--v-dot: #7A916D" aria-hidden="true"></span>
+            <span class="version-card__main">
+              <span class="version-card__title">
+                <strong class="mono">v0.2.4</strong>
+                <span class="version-card__tag">LTS</span>
+              </span>
+              <span class="version-card__desc">Stabilitas jangka panjang untuk perangkat kerja</span>
+            </span>
+            <span class="version-card__meta mono">44 MB</span>
+          </button>
+
+          <button type="button" class="version-card" role="radio" aria-checked="false" data-version-btn="v0.1.9" tabindex="-1">
+            <span class="version-card__dot" style="--v-dot: #CE8F40" aria-hidden="true"></span>
+            <span class="version-card__main">
+              <span class="version-card__title">
+                <strong class="mono">v0.1.9</strong>
+                <span class="version-card__tag">Arsip</span>
+              </span>
+              <span class="version-card__desc">Rilis ringan awal untuk kompatibilitas lawas</span>
+            </span>
+            <span class="version-card__meta mono">39 MB</span>
+          </button>
+        </div>
+
+        <!-- Format selector -->
+        <div class="buy-control">
+          <div class="buy-control__label">
+            <span>Format paket</span>
+            <span class="buy-control__value mono" data-format-label>.exe (Installer)</span>
+          </div>
+          <div class="format-group" role="radiogroup" aria-label="Pilih format installer">
+            <button type="button" class="format-chip" role="radio" aria-checked="true" data-format-btn="exe" tabindex="0">.exe</button>
+            <button type="button" class="format-chip" role="radio" aria-checked="false" data-format-btn="msi" tabindex="-1">.msi</button>
+            <button type="button" class="format-chip" role="radio" aria-checked="false" data-format-btn="zip" tabindex="-1">portable</button>
+          </div>
+        </div>
+
+        <!-- Key highlights for active version -->
+        <ul class="release-notes" data-release-notes>
+          <li>Enam modul lokal: AI Assistant, Calendar, Inbox, Chat, Note, Finance</li>
+          <li>Waktu startup turun ke ~40 ms pada Windows 11 x64</li>
+          <li>Peningkatan indeks pencarian offline tanpa telemetri</li>
+        </ul>
+
+        <!-- Copyable SHA-256 row -->
+        <div class="checksum-row">
+          <span class="checksum-row__val mono" data-checksum-val>sha256: 9f4c2a8b…7e1d</span>
+          <button type="button" class="checksum-row__btn" data-copy-checksum>Salin</button>
+        </div>
+
+        <!-- Signature tactile download key -->
+        <button type="button" class="add-key add-key--wide" data-add-btn>
+          <span class="add-key__cap">
+            <span class="add-key__sheen" aria-hidden="true"></span>
+            <span class="add-key__label-wrap">
+              <span class="add-key__label add-key__label--default" data-download-cta>Download v0.3.0 · 48 MB</span>
+              <span class="add-key__label add-key__label--added">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 8.5l3.2 3.2L13 5"/>
+                </svg>
+                Ditambahkan ke antrian
+              </span>
+            </span>
+            <span class="add-key__plus" aria-hidden="true"></span>
+            <span class="add-key__progress" aria-hidden="true"></span>
+          </span>
+        </button>
+
+        <p class="buy-shipping">
+          Installer bersih tanpa bundel atau akun wajib. Arsip versi lama tetap tersimpan rapi.
+        </p>
+
+        <div class="accordion" data-accordion>
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-specs">
+              <span>Persyaratan sistem</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" id="acc-specs">
+              <div class="accordion__content">
+                <div class="spec-row"><span>Sistem operasi</span><span>Windows 10 / 11</span></div>
+                <div class="spec-row"><span>Arsitektur</span><span>x64 (64-bit)</span></div>
+                <div class="spec-row"><span>Ukuran installer</span><span>48 MB</span></div>
+                <div class="spec-row"><span>RAM minimum</span><span>4 GB</span></div>
+                <div class="spec-row"><span>Penyimpanan</span><span>180 MB ruang kosong</span></div>
+                <div class="spec-row"><span>Format paket</span><span>.exe / .msi / portable</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-box">
+              <span>Isi paket rilis</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" id="acc-box">
+              <div class="accordion__content">
+                <div class="spec-row"><span>Aplikasi utama</span><span>HanzzWiki v0.3.0</span></div>
+                <div class="spec-row"><span>Verifikasi</span><span>SHA-256 Checksum</span></div>
+                <div class="spec-row"><span>Dokumentasi</span><span>Panduan offline (.md)</span></div>
+                <div class="spec-row"><span>Mode portabel</span><span>Tanpa ubah registry</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion__item">
+            <button type="button" class="accordion__trigger" aria-expanded="false" aria-controls="acc-repair">
+              <span>Keamanan &amp; arsip versi</span>
+              <span class="accordion__icon" aria-hidden="true"></span>
+            </button>
+            <div class="accordion__panel" id="acc-repair">
+              <div class="accordion__content">
+                <div class="spec-row"><span>Arsip rilis</span><span>Tersimpan hingga 10 tahun</span></div>
+                <div class="spec-row"><span>Iklan / bundel</span><span>Nol</span></div>
+                <div class="spec-row"><span>Sumber kode</span><span>github.com/HanzzSama</span></div>
+                <div class="spec-row"><span>Pembaruan</span><span>Opsional &amp; transparan</span></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Owners -->
+    <section class="owners" id="owners" tabindex="-1" aria-label="Catatan pengguna">
+      <div class="owners__head reveal">
+        <h2 class="owners__title">Kata pengguna</h2>
+        <span class="owners__avg mono">4.8 / 5.0 &middot; 2.140 ulasan</span>
+      </div>
+
+      <div class="owners__quote-wrap">
+        <blockquote class="owners__quote" data-owner-quote>
+          &ldquo;Tempat download aplikasi Windows yang tenang. Tanpa tombol palsu, installer langsung jalan, dan arsip versi lama selalu tersedia.&rdquo;
+        </blockquote>
+      </div>
+
+      <div class="owners__tabs" role="tablist" aria-label="Ulasan pengguna pilihan">
+        <button
+          type="button"
+          class="owner-tab"
+          role="tab"
+          aria-selected="true"
+          data-owner-tab="0"
+          tabindex="0"
+          style="--tab-swatch: #B9C3AE"
+        >
+          <span class="owner-tab__progress" aria-hidden="true"></span>
+          <span class="owner-tab__row">
+            <span class="owner-tab__swatch" aria-hidden="true"></span>
+            <span class="owner-tab__info">
+              <span class="owner-tab__name">Raka P.</span>
+              <span class="owner-tab__meta">Bandung · Windows 11</span>
+            </span>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="owner-tab"
+          role="tab"
+          aria-selected="false"
+          data-owner-tab="1"
+          tabindex="-1"
+          style="--tab-swatch: #E4E0D8"
+        >
+          <span class="owner-tab__progress" aria-hidden="true"></span>
+          <span class="owner-tab__row">
+            <span class="owner-tab__swatch" aria-hidden="true"></span>
+            <span class="owner-tab__info">
+              <span class="owner-tab__name">Nadia S.</span>
+              <span class="owner-tab__meta">Jakarta · Windows 10</span>
+            </span>
+          </span>
+        </button>
+
+        <button
+          type="button"
+          class="owner-tab"
+          role="tab"
+          aria-selected="false"
+          data-owner-tab="2"
+          tabindex="-1"
+          style="--tab-swatch: #EBD8A2"
+        >
+          <span class="owner-tab__progress" aria-hidden="true"></span>
+          <span class="owner-tab__row">
+            <span class="owner-tab__swatch" aria-hidden="true"></span>
+            <span class="owner-tab__info">
+              <span class="owner-tab__name">Dimas A.</span>
+              <span class="owner-tab__meta">Yogyakarta · Windows 11</span>
+            </span>
+          </span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- 6. Footer -->
+  <footer class="footer">
+    <div class="footer-panel reveal">
+      <div class="footer-panel__top">
+        <div>
+          <h2 class="footer-panel__title">Unduh bersih di Windows Anda.</h2>
+          <p class="footer-panel__copy">
+            Tanpa pop-up, tanpa bundel tersembunyi. Ambil versi terbaru atau telusuri arsip rilis kapan pun Anda butuhkan.
+          </p>
+        </div>
+
+        <button type="button" class="add-key add-key--on-dark" data-add-btn>
+          <span class="add-key__cap">
+            <span class="add-key__sheen" aria-hidden="true"></span>
+            <span class="add-key__label-wrap">
+              <span class="add-key__label add-key__label--default">Download v0.3.0</span>
+              <span class="add-key__label add-key__label--added">
+                <svg width="14" height="14" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M3 8.5l3.2 3.2L13 5"/>
+                </svg>
+                Siap diunduh
+              </span>
+            </span>
+            <span class="add-key__plus" aria-hidden="true"></span>
+            <span class="add-key__progress" aria-hidden="true"></span>
+          </span>
+        </button>
+      </div>
+    </div>
+
+    <div class="footer-main">
+      <div class="footer-brand">
+        <a href="#top" class="wordmark" data-scroll-to="#top">
+          <img src="./assets/hanzzwiki-logo.png" alt="" class="wordmark-logo" width="26" height="26" draggable="false">
+          <span>hanzzwiki</span>
+        </a>
+        <p class="footer-brand__line">
+          Direktori dan pusat unduhan aplikasi Windows yang bersih, cepat, dan terkurasi.
+        </p>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Platform</h3>
+        <ul class="footer-col__list">
+          <li><a href="#design" class="footer-link" data-scroll-to="#design">Anatomi</a></li>
+          <li><a href="#owners" class="footer-link" data-scroll-to="#owners">Pengguna</a></li>
+          <li><a href="#buy" class="footer-link" data-scroll-to="#buy">Download</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Bantuan</h3>
+        <ul class="footer-col__list">
+          <li><a href="#buy" class="footer-link" data-scroll-to="#buy">Arsip versi</a></li>
+          <li><a href="#buy" class="footer-link" data-scroll-to="#buy">Verifikasi SHA-256</a></li>
+          <li><a href="#buy" class="footer-link" data-scroll-to="#buy">Panduan instalasi</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-col__title">Proyek</h3>
+        <ul class="footer-col__list">
+          <li><a href="https://github.com/HanzzSama/HanzzWiki" class="footer-link" target="_blank" rel="noopener">GitHub Repo</a></li>
+          <li><a href="#owners" class="footer-link" data-scroll-to="#owners">Catatan rilis</a></li>
+          <li><a href="#chapter-inside" class="footer-link" data-scroll-to="#chapter-inside">Arsitektur</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-wordmark-row" data-footer-wordmark>
+      <div class="footer-giant" aria-hidden="true">
+        <span class="footer-giant__letter">h</span>
+        <span class="footer-giant__letter">a</span>
+        <span class="footer-giant__letter">n</span>
+        <span class="footer-giant__letter">z</span>
+        <span class="footer-giant__letter">z</span>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <span>&copy; 2026 HanzzWiki. Semua hak dilindungi.</span>
+      <span>Unduhan Windows x64 bersih, cepat, dan terverifikasi.</span>
+    </div>
+  </footer>
+
+  <div class="footer-credit" data-credit="onepaste">
+    <a href="https://onepaste.dev/?utm_source=credit&amp;utm_medium=footer&amp;utm_campaign=halde" target="_blank" rel="noopener">Design: onepaste</a>
+  </div>
+
+  <!-- Pinned CDN libraries -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/Flip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/CustomEase.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lenis@1.3.26/dist/lenis.min.js"></script>
+
+  <script type="module" src="./js/main.js"></script>
+</body>
+</html>

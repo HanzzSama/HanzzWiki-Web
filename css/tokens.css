@@ -1,0 +1,58 @@
+/* Halde One design tokens */
+:root {
+  /* Core palette */
+  --stone: #E8E5DF;
+  --paper: #F3F1EC;
+  --ink: #1B1A18;
+  --ink-soft: rgba(27, 26, 24, 0.66);
+  --line: rgba(27, 26, 24, 0.12);
+  --line-dark: rgba(243, 241, 236, 0.16);
+
+  /* Accent (Terracotta) */
+  --cobalt: #E07A5F;
+  --cobalt-base: #A34B34;
+
+  /* Wood */
+  --oak-a: #C99C69;
+  --oak-b: #B98955;
+
+  /* Finishes (shell / shade) */
+  --chalk-shell: #E4E0D8;
+  --chalk-shade: #C9C3B8;
+  --sage-shell: #B9C3AE;
+  --sage-shade: #98A48C;
+  --butter-shell: #EBD8A2;
+  --butter-shade: #CDB97F;
+
+  /* Active finish tokens (updated by JS on root) */
+  --finish-shell: var(--chalk-shell);
+  --finish-shade: var(--chalk-shade);
+
+  /* Pinned story chapter backgrounds */
+  --bg-hero: #E8E5DF;
+  --bg-oak: #EBDFCC;
+  --bg-ports: #DCE3E4;
+  --bg-dial: #E3E6D6;
+  --bg-inside: #E8E5DF;
+
+  /* Typography */
+  --font-sans: 'Archivo', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'IBM Plex Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  /* Motion */
+  --ease: cubic-bezier(0.16, 1, 0.3, 1);
+  --t-color: 0.2s;
+  --t-enter: 0.7s;
+
+  /* Layout */
+  --nav-h: 64px;
+  --gutter: clamp(1.25rem, 3.2vw, 2.75rem);
+  --max-w: 1440px;
+  --radius-tile: 16px;
+  --radius-btn: 14px;
+  --radius-sm: 10px;
+
+  /* Story dot field mask position (updated each frame) */
+  --mask-x: 50%;
+  --mask-y: 48%;
+}
